@@ -100,11 +100,11 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 👨‍💻 Author
 
-Created with ❤️ by [Your Name]
+Created with ❤️ by Vaibhav 
 
 ## 🔗 Live Demo
 
-[View Live Demo](https://yourusername.github.io/taskmaster-pro)
+[View Live Demo]( http://localhost:8000)
 
 ---
 
