@@ -104,7 +104,7 @@ Created with ❤️ by Vaibhav
 
 ## 🔗 Live Demo
 
-[View Live Demo]( http://localhost:8000)
+[View Live Demo](https://va7249.github.io/taskmaster-pro/)
 
 ---
 
